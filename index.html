@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roteiro Gramado 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style id="css">
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1230);--ink:light-dark(#1a1d33,#eef0fb);--mut:light-dark(#5b6080,#a9aed2);--band:light-dark(#263580,#18205a);--col:light-dark(#eef1fb,#161b44);--card:light-dark(#ffffff,#212862);--line:light-dark(#d8dcf0,#2f3672);--plan:#4a63e0;--real:#d9488f;--ok:#2f7a5f;--warn:#c4472d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bree Serif",Georgia,serif;font-weight:400;margin:0;line-height:1.05;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--real);outline-offset:2px}
+.top{background:var(--band);color:#fff;padding:22px max(4vw,16px) 0;position:relative}
+.top .row{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;max-width:1600px;margin:auto}
+.top h1{font-size:clamp(30px,4.4vw,46px)}
+.top p{margin:6px 0 0;color:#cfd6ff}
+.nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.nav a{color:#fff;text-decoration:none;padding:10px 14px;border-radius:999px;border:1px solid #ffffff44;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{background:#ffffff1f}
+.pill{font-size:13px;padding:6px 12px;border-radius:999px;background:#ffffff1f;white-space:nowrap}
+.crew{display:block;width:min(300px,100%);height:auto;margin-bottom:-6px}
+.flake{opacity:.85}
+@media(prefers-reduced-motion:no-preference){.flake{animation:fall 7s linear infinite}.f1{animation-duration:9s;animation-delay:-3s}.f2{animation-duration:11s;animation-delay:-6s}.b1{animation:tw 1.6s steps(2) infinite}.b2{animation:tw 1.6s steps(2) infinite -.8s}}
+@keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(130px)}}
+@keyframes tw{50%{opacity:.35}}
+@media(max-width:600px){.crew{order:-1;width:100%;max-width:320px}}
+.roofs{display:block;width:100%;height:46px;margin-top:14px}
+.board{display:flex;gap:14px;overflow-x:auto;padding:18px max(4vw,16px) 22px;scroll-snap-type:x proximity;align-items:flex-start}
+.col{flex:0 0 292px;background:var(--col);border-radius:14px;scroll-snap-align:start;display:flex;flex-direction:column;max-height:none}
+.col.ideas{background:transparent;border:2px dashed var(--line)}
+.col header{padding:14px 14px 8px;display:flex;align-items:baseline;gap:8px}
+.col h3{font-size:22px}
+.col .wd{color:var(--mut);font-size:14px}
+.col .sum{margin-left:auto;font-weight:800;font-size:14px;white-space:nowrap}
+.list{padding:4px 10px 6px;min-height:60px;display:flex;flex-direction:column;gap:8px;border-radius:10px}
+.list.over{background:color-mix(in srgb,var(--plan) 14%,transparent)}
+.card{background:var(--card);border-radius:10px;padding:10px 12px;display:grid;grid-template-columns:52px 1fr;gap:8px;box-shadow:0 1px 0 var(--line),0 2px 6px #0b123a14;cursor:grab;border:0;text-align:left;width:100%}
+.card:hover{box-shadow:0 1px 0 var(--line),0 6px 16px #0b123a26}
+.card.drag{opacity:.4}
+.card .t{font-weight:800;font-size:15px;color:var(--plan);white-space:nowrap;padding-top:1px}
+.card .t.none{color:var(--mut);font-weight:600}
+.card h4{margin:0;font-size:16px;line-height:1.25}
+.card .pl{margin:2px 0 0;color:var(--mut);font-size:13px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;font-size:13px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--c) 15%,transparent)}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.money{margin-left:auto;font-weight:800;white-space:nowrap}
+.money s{color:var(--mut);font-weight:600;margin-right:4px}
+.paid{color:var(--real)}
+.card .warn{margin:6px 0 0;font-size:13px;line-height:1.35;color:var(--warn);background:color-mix(in srgb,var(--warn) 10%,transparent);border-radius:6px;padding:4px 6px}
+.card.hasw{box-shadow:inset 3px 0 0 var(--warn),0 1px 0 var(--line)}
+.wbox{font-size:14px;color:var(--warn);background:color-mix(in srgb,var(--warn) 10%,transparent);border-radius:10px;padding:8px 10px;margin:0}
+.add{margin:4px 10px 12px;padding:10px;border-radius:10px;border:0;background:transparent;color:var(--mut);text-align:left;min-height:44px}
+.add:hover{background:color-mix(in srgb,var(--plan) 10%,transparent);color:var(--ink)}
+.note{color:var(--mut);font-size:13px;padding:0 max(4vw,16px);max-width:1600px;margin:0 auto}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}
+.dash{max-width:1240px;margin:auto}
+.dash h2{font-size:clamp(28px,3.6vw,40px)}
+.lead{color:var(--mut);margin:8px 0 24px;max-width:70ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.kpi{padding:14px 16px 16px 0}
+.kpi span{display:block;color:var(--mut);font-size:14px}
+.kpi b{font-size:clamp(24px,3vw,32px);font-family:"Bree Serif",serif;font-weight:400;white-space:nowrap}
+.kpi small{display:block;font-size:13px;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:36px;margin-top:32px}
+.grid2 h3{font-size:22px;margin-bottom:6px}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--mut);margin-bottom:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bars{display:grid;gap:10px}
+.br{display:grid;grid-template-columns:78px 1fr 92px;gap:10px;align-items:center;font-size:14px}
+.br .tr{display:grid;gap:3px}
+.br .bp,.br .bq{height:12px;border-radius:3px;background:var(--plan);min-width:2px}
+.br .bq{background:var(--real)}
+.br .v{text-align:right;white-space:nowrap;line-height:1.25}
+.br .v em{display:block;font-style:normal;color:var(--real);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--mut);font-size:13px}
+td input{width:96px;text-align:right;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:16px}
+.meter{height:6px;border-radius:3px;background:var(--line);margin-top:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--plan)}
+.meter i.over{background:var(--warn)}
+tfoot td{font-weight:800;border-bottom:0}
+dialog{border:0;border-radius:16px;padding:0;width:min(520px,94vw);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px #0007}
+dialog::backdrop{background:#0b123a88}
+dialog form{padding:20px;display:grid;gap:12px}
+dialog h3{font-size:24px}
+.f{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+.f input,.f select,.f textarea{font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:44px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+.btn.pri{background:var(--plan);color:#fff;border-color:var(--plan);margin-left:auto}
+.btn.del{color:var(--warn)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 12px 10px 16px;border-radius:12px;display:flex;gap:12px;align-items:center;font-size:15px;z-index:9}
+.toast button{background:transparent;border:1px solid currentColor;border-radius:8px;padding:6px 10px;color:inherit}
+@media(max-width:600px){.col{flex-basis:84vw}.two{grid-template-columns:1fr}.br{grid-template-columns:58px 1fr 80px}th,td{padding:8px 3px}td input{width:78px}}
+@media(prefers-reduced-motion:no-preference){.card{transition:box-shadow .15s,transform .15s}.card:active{transform:scale(.98)}}
+</style></head><body>
+<div id="root"></div>
+<script type="application/json" id="data">{"v": 3, "budget": {"hosp": 3000, "transp": 1700, "pass": 2900, "alim": 2000, "comp": 600, "out": 300}, "cards": [{"id": "g1", "day": "2027-01-11", "o": 1, "time": "07:00", "title": "Saída de Sorocaba", "place": "Sorocaba → Guarulhos", "cat": "transp", "est": 200, "real": null, "notes": "Valor de exemplo para ida ao aeroporto (carro/estacionamento ou transfer).", "warn": ""}, {"id": "g2", "day": "2027-01-11", "o": 2, "time": "10:00", "title": "Chegada em Guarulhos (GRU)", "place": "Aeroporto de Guarulhos", "cat": "transp", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g3", "day": "2027-01-11", "o": 3, "time": "11:00", "title": "Voo GRU → POA", "place": "Guarulhos → Porto Alegre", "cat": "transp", "est": 753.82, "real": 753.82, "notes": "Ida e volta para 2 pessoas, com milhas (taxas e complemento): R$ 753,82. A volta (POA → GRU, 16/01) já está incluída neste valor.", "warn": ""}, {"id": "g4", "day": "2027-01-11", "o": 4, "time": "12:00", "title": "Chegada em Porto Alegre", "place": "Aeroporto Salgado Filho", "cat": "transp", "est": 0, "real": null, "notes": ""}, {"id": "g5", "day": "2027-01-11", "o": 5, "time": "13:00", "title": "Transfer POA → Gramado", "place": "Porto Alegre → Gramado", "cat": "transp", "est": 300, "real": null, "notes": "Cerca de 2h de estrada. Transfer privativo a partir de R$ 300.", "warn": ""}, {"id": "g6", "day": "2027-01-11", "o": 6, "time": "16:00", "title": "Chegada no hotel (check-in, 5 noites)", "place": "Gramado", "cat": "hosp", "est": 2228.64, "real": 2228.64, "notes": "Hotel, 5 noites: 2 × R$ 1.114,32 = R$ 2.228,64.", "warn": ""}, {"id": "g7", "day": "2027-01-11", "o": 7, "time": "17:00", "title": "Se acomodar", "place": "Hotel", "cat": "out", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g8", "day": "2027-01-11", "o": 8, "time": "18:00", "title": "Rua Coberta e \"Centrinho\"", "place": "Centro de Gramado", "cat": "pass", "est": 0, "real": null, "notes": "Gratuito.", "warn": ""}, {"id": "g9", "day": "2027-01-11", "o": 9, "time": "20:00", "title": "Passeio pelo centro iluminado", "place": "Centro de Gramado", "cat": "pass", "est": 0, "real": null, "notes": "O Show de Acendimento acontece só até 10/01, mas a decoração do Natal Luz segue até 17/01."}, {"id": "g10", "day": "2027-01-11", "o": 10, "time": "22:00", "title": "Hector Pizzaria", "place": "Gramado", "cat": "alim", "est": 200, "real": null, "notes": "", "warn": ""}, {"id": "g11", "day": "2027-01-12", "o": 11, "time": "06:00", "title": "Café da manhã no hotel", "place": "Hotel", "cat": "alim", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g12", "day": "2027-01-12", "o": 12, "time": "07:00", "title": "Saída de Gramado", "place": "Gramado → Vale dos Vinhedos", "cat": "transp", "est": 400, "real": null, "notes": "Cerca de 2h até o Vale dos Vinhedos. Valor de exemplo para transporte ou passeio.", "warn": ""}, {"id": "g13", "day": "2027-01-12", "o": 13, "time": "10:00", "title": "Visita guiada com degustação", "place": "Casa Valduga, Vale dos Vinhedos", "cat": "pass", "est": 300, "real": null, "notes": "Troca da Colheita e Pisa da Uva, que costuma acontecer só em fevereiro. Reservar pelo Wine Locals; valor de exemplo."}, {"id": "g14", "day": "2027-01-12", "o": 14, "time": "12:00", "title": "Almoço harmonizado", "place": "Restaurante Maria Valduga", "cat": "alim", "est": 360, "real": null, "notes": "Cerca de R$ 180 por pessoa. Reservar com antecedência."}, {"id": "g15", "day": "2027-01-12", "o": 15, "time": "14:30", "title": "Vinícola Larentis", "place": "Vale dos Vinhedos", "cat": "pass", "est": 100, "real": null, "notes": "Fecha às 17h em dias úteis."}, {"id": "g16", "day": "2027-01-12", "o": 16, "time": "18:00", "title": "Retorno a Gramado", "place": "Vale dos Vinhedos → Gramado", "cat": "transp", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g17", "day": "2027-01-13", "o": 17, "time": "08:00", "title": "Café da manhã no hotel", "place": "Hotel", "cat": "alim", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g18", "day": "2027-01-13", "o": 18, "time": "09:00", "title": "Skyglass Canela", "place": "Canela", "cat": "pass", "est": 260, "real": null, "notes": "Abre às 9h. Chegar cedo evita fila.", "warn": ""}, {"id": "g19", "day": "2027-01-13", "o": 19, "time": "12:00", "title": "Almoço em Canela", "place": "Canela", "cat": "alim", "est": 160, "real": null, "notes": "", "warn": ""}, {"id": "g20", "day": "2027-01-13", "o": 20, "time": "13:00", "title": "Mundo a Vapor e Alpen Park", "place": "Canela", "cat": "pass", "est": 340, "real": null, "notes": "Ficam no mesmo caminho em Canela. Floribal foi para Ideias."}, {"id": "g21", "day": "2027-01-13", "o": 21, "time": "16:00", "title": "Catedral de Pedra (N. S. de Lourdes)", "place": "Centro de Canela", "cat": "pass", "est": 0, "real": null, "notes": "Gratuito.", "warn": ""}, {"id": "g22", "day": "2027-01-13", "o": 22, "time": "19:00", "title": "Estação Campos de Canela", "place": "Canela", "cat": "alim", "est": 100, "real": null, "notes": "", "warn": ""}, {"id": "g23", "day": "2027-01-13", "o": 23, "time": "22:00", "title": "Pizzaria Toca da Bruxa", "place": "Gramado", "cat": "alim", "est": 200, "real": null, "notes": "", "warn": ""}, {"id": "g24", "day": "2027-01-13", "o": 24, "time": "18:00", "title": "Gasolina e deslocamentos em Canela", "place": "Gramado ↔ Canela", "cat": "transp", "est": 120, "real": null, "notes": "", "warn": ""}, {"id": "g25", "day": "2027-01-14", "o": 25, "time": "08:00", "title": "Café da manhã no hotel", "place": "Hotel", "cat": "alim", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g26", "day": "2027-01-14", "o": 26, "time": "09:00", "title": "Chegar na entrada do Snowland", "place": "Snowland, Gramado", "cat": "pass", "est": 340, "real": null, "notes": "O parque abre às 10h e fecha às 17h. A partir de R$ 164 por pessoa.", "warn": ""}, {"id": "g27", "day": "2027-01-14", "o": 27, "time": "10:00", "title": "Vilarejo Alpino", "place": "Snowland", "cat": "pass", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g28", "day": "2027-01-14", "o": 28, "time": "12:00", "title": "Almoço na praça de alimentação", "place": "Snowland", "cat": "alim", "est": 200, "real": null, "notes": "", "warn": ""}, {"id": "g29", "day": "2027-01-14", "o": 29, "time": "13:00", "title": "Montanha de neve e fotos", "place": "Snowland", "cat": "pass", "est": 0, "real": null, "notes": "A Montanha de Neve fecha às 16h30.", "warn": ""}, {"id": "g30", "day": "2027-01-14", "o": 30, "time": "15:00", "title": "Esqui e snowboard", "place": "Snowland", "cat": "pass", "est": 300, "real": null, "notes": "Aula ou equipamento à parte; valor de exemplo.", "warn": ""}, {"id": "g31", "day": "2027-01-14", "o": 31, "time": "16:00", "title": "Hot Café", "place": "Snowland", "cat": "alim", "est": 60, "real": null, "notes": "", "warn": ""}, {"id": "g32", "day": "2027-01-14", "o": 32, "time": "16:30", "title": "Devolver equipamento", "place": "Snowland", "cat": "out", "est": 0, "real": null, "notes": "O parque fecha às 17h."}, {"id": "g35", "day": "2027-01-15", "o": 35, "time": "08:00", "title": "Café da manhã no hotel", "place": "Hotel", "cat": "alim", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g36", "day": "2027-01-15", "o": 36, "time": "09:00", "title": "Lago Negro", "place": "Gramado", "cat": "pass", "est": 40, "real": null, "notes": "Entrada gratuita; valor é para o pedalinho.", "warn": ""}, {"id": "g37", "day": "2027-01-15", "o": 37, "time": "13:00", "title": "Almoço no Centrinho", "place": "Centro de Gramado", "cat": "alim", "est": 160, "real": null, "notes": "", "warn": ""}, {"id": "g39", "day": "2027-01-15", "o": 39, "time": "18:00", "title": "Jantar no Centrinho", "place": "Centro de Gramado", "cat": "alim", "est": 250, "real": null, "notes": "", "warn": ""}, {"id": "g41", "day": "2027-01-16", "o": 41, "time": "08:00", "title": "Café da manhã no hotel", "place": "Hotel", "cat": "alim", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g42", "day": "2027-01-16", "o": 42, "time": "12:00", "title": "Check-out", "place": "Hotel", "cat": "hosp", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g43", "day": "2027-01-16", "o": 43, "time": "12:30", "title": "Transfer Gramado → POA", "place": "Gramado → Porto Alegre", "cat": "transp", "est": 300, "real": null, "notes": ""}, {"id": "g44", "day": "2027-01-16", "o": 44, "time": "14:30", "title": "Chegada em Porto Alegre", "place": "Aeroporto Salgado Filho", "cat": "transp", "est": 0, "real": null, "notes": "Folga de 2h30 para o voo das 17h."}, {"id": "g45", "day": "2027-01-16", "o": 45, "time": "17:00", "title": "Voo POA → GRU", "place": "Porto Alegre → Guarulhos", "cat": "transp", "est": 0, "real": null, "notes": "Incluído no valor do voo de ida (11/01).", "warn": ""}, {"id": "g46", "day": "2027-01-16", "o": 46, "time": "18:00", "title": "Chegada em Guarulhos", "place": "Aeroporto de Guarulhos", "cat": "transp", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "g47", "day": "2027-01-16", "o": 47, "time": "22:00", "title": "Chegada em Sorocaba", "place": "Guarulhos → Sorocaba", "cat": "transp", "est": 200, "real": null, "notes": "", "warn": ""}, {"id": "g48", "day": "ideias", "o": 48, "time": "", "title": "Mini Mundo", "place": "Gramado", "cat": "pass", "est": 180, "real": null, "notes": "", "warn": ""}, {"id": "g49", "day": "ideias", "o": 49, "time": "", "title": "Dreamland (museu de cera)", "place": "Gramado", "cat": "pass", "est": 200, "real": null, "notes": "", "warn": ""}, {"id": "g50", "day": "ideias", "o": 50, "time": "", "title": "Parque do Caracol e Bondinhos Aéreos", "place": "Canela", "cat": "pass", "est": 220, "real": null, "notes": "Bom encaixe no dia de Canela (13/01).", "warn": ""}, {"id": "g51", "day": "ideias", "o": 51, "time": "", "title": "Gramado Zoo", "place": "Gramado", "cat": "pass", "est": 180, "real": null, "notes": "", "warn": ""}, {"id": "g52", "day": "ideias", "o": 52, "time": "", "title": "Le Jardin Parque de Lavanda", "place": "Gramado", "cat": "pass", "est": 100, "real": null, "notes": "", "warn": ""}, {"id": "g53", "day": "2027-01-14", "o": 53, "time": "19:30", "title": "Jantar de fondue", "place": "Gramado", "cat": "alim", "est": 400, "real": null, "notes": "Ocupa a noite em que estavam o Nativitaten e o Caminho das Luzes.", "warn": ""}, {"id": "g54", "day": "ideias", "o": 54, "time": "", "title": "Café colonial", "place": "Gramado", "cat": "alim", "est": 240, "real": null, "notes": "", "warn": ""}, {"id": "g55", "day": "ideias", "o": 55, "time": "", "title": "Compras de chocolates", "place": "Gramado", "cat": "comp", "est": 250, "real": null, "notes": "", "warn": ""}, {"id": "g56", "day": "ideias", "o": 56, "time": "", "title": "Rua Torta e Av. das Hortênsias", "place": "Gramado", "cat": "pass", "est": 0, "real": null, "notes": "", "warn": ""}, {"id": "h1001", "day": "2027-01-12", "o": 1001, "time": "16:00", "title": "Wine Garden Miolo", "place": "Vale dos Vinhedos", "cat": "pass", "est": 100, "real": null, "notes": ""}, {"id": "h1002", "day": "2027-01-15", "o": 1002, "time": "15:00", "title": "Aldeia do Papai Noel", "place": "Av. Borges de Medeiros, 2.300, Gramado", "cat": "pass", "est": 200, "real": null, "notes": "Aberta o ano todo. Troca da Vila de Natal, que fecha em 10/01. Confirmar horário e preço."}, {"id": "h1003", "day": "2027-01-15", "o": 1003, "time": "19:30", "title": "Passeio noturno pelo centro iluminado", "place": "Centro de Gramado", "cat": "pass", "est": 0, "real": null, "notes": ""}, {"id": "h1004", "day": "ideias", "o": 1004, "time": "", "title": "Parada de Natal (sextas, 15h ou 16h)", "place": "Av. Borges de Medeiros", "cat": "pass", "est": 0, "real": null, "notes": "Só se for confirmada para 15/01; a programação divulgada vai até 10/01."}, {"id": "h1005", "day": "ideias", "o": 1005, "time": "", "title": "Floribal", "place": "Canela", "cat": "pass", "est": 200, "real": null, "notes": ""}]}</script>
+<script id="app">
+{
+let S=JSON.parse(document.getElementById('data').textContent);
+const DAYS=[["ideias","Ideias","sem dia"],["2027-01-11","Seg 11","jan"],["2027-01-12","Ter 12","jan"],["2027-01-13","Qua 13","jan"],["2027-01-14","Qui 14","jan"],["2027-01-15","Sex 15","jan"],["2027-01-16","Sáb 16","jan"]];
+const CATS=[["hosp","Hospedagem","#7b5cd6"],["transp","Transporte","#3a7bd5"],["pass","Passeios","#2f8f6b"],["alim","Alimentação","#d9822b"],["comp","Compras","#d9488f"],["out","Outros","#7a8095"]];
+const catOf=k=>CATS.find(c=>c[0]===k)||CATS[5];
+const fm=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const R=n=>fm.format(n||0);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>{if(v===''||v==null)return null;const n=Number(String(v).replace(',','.'));return isFinite(n)?n:null};
+const PAL={K:'#1b1b24',H:'#2a2320',S:'#f1c7a5',s:'#d9a582',B:'#4a3b34',R:'#d62839',r:'#9c1c2b',W:'#ffffff',w:'#d9dbe6',D:'#24242d',d:'#3b3b48',J:'#35548a',j:'#243a63',L:'#9a6a44',l:'#7a5134',C:'#efeaf3',c:'#cfc8da',G:'#3f8f6b',m:'#e58a98',P:'#5a3a26',p:'#3f281a',O:'#dc9548',o:'#b8732f',Y:'#f7e6c8',N:'#141418',E:'#1b1b24',V:'#ffffff',g:'#f2c94c'};
+const SPR={
+eu:[".............WW.",".....RRRRRRRRWW.","....RRRRRRRRR...","...RRRRRRRRRR...","...WWWWWWWWWW...","...HHHHHHHHHH...","...HSSSSSSSSH...","...SSESSSSESS...","...SSSSSSSSSS...","...BSSSssSSSB...","...BBSSSSSSBB...","....BBBBBBBB....",".....DDDDDD.....","...DDDDDDDDDD...","..DDDDwDDwDDDD..","..DDDDwDDwDDDD..","..DDDdDDDDdDDD..","..SDDDDDDDDDDS..","...DDDDDDDDDD...","...JJJJJJJJJJ...","...JJJJjjJJJJ...","...JJJJ..JJJJ...","...JJJJ..JJJJ...","...jJJJ..JJJj...","..KKKKK..KKKKK..","..WWWWW..WWWWW.."],
+ela:[".............WW.",".....RRRRRRRRWW.","....RRRRRRRRR...","...RRRRRRRRRR...","...WWWWWWWWWW...","...LLLLLLLLLL...","..LLLLLLLLLLLL..","..LLSSSSSSSSLL..","..LLSESSSSESLL..","..LLSSSSSSSSLL..","..LLSSSmmSSSLL..","..LLLSSSSSSLLL..","..LLLCCCCCCLLL..","..LLCCCCCCCCLL..","..LLCCCGCCCCLL..","..LLCCCCCgCCLL..","..LlCCCCCCCClL..","..SlCCCCCCCClS..","....cccccccc....","....PPPPPPPP....","....PPPPPPPP....","....PPP..PPP....","...pPPP..PPPp...","....PPP..PPP....","...KKKK..KKKK...","...KKKK..KKKK..."],
+shiba:["............RRRW..","...........RRRRR..","..........WWWWWW..","..........OoOOoO..",".OO.......OOOOOOO.","O..O......OOEOOOYY","O.OO.....OOOOOYYYN",".OO......OOOOYYYY.","..OOOOOOOOOOYYYY..","..OOOOOOOOOOYYY...","..OOOOOOOOOOOY....","..YYOOOOOOOOYY....","..YY.YY...YY.YY...","..YY.YY...YY.YY..."],
+frenchie:[".KK..........KK.",".KmK........KmK.",".KmmK......KmmK.","..KmKKKKKKKKmK..","..KKKKKWWKKKKK..","..KKVKKWWKKVKK..","..KKKKWWWWKKKK..","..KKKWWNNWWKKK..","...KKWWmmWWKK...","....RRRRRRRRr...","...KWWWWWWWWKr..","...KWWWWWWWWK...","...WWW.KK.WWW...","...WW..KK..WW..."]
+};
+function spr(n,z,x,y){const a=SPR[n];let o='';a.forEach((row,j)=>{let i=0;while(i<row.length){const ch=row[i];if(ch==='.'){i++;continue}let k=i;while(k<row.length&&row[k]===ch)k++;o+=`<rect x="${x+i*z}" y="${y+j*z}" width="${(k-i)*z}" height="${z}" fill="${PAL[ch]}"/>`;i=k}});return o}
+
+const root=document.getElementById('root');
+let status='Versão publicada · edições não são salvas',undo=null;
+
+root.innerHTML=`<header class="top"><div class="row"><div><h1>Gramado e Canela</h1><p>11 a 16 de janeiro de 2027 · nosso roteiro de viagem</p></div>
+<svg class="crew" viewBox="0 0 300 132" width="300" height="132" role="img" aria-label="Nós dois, o shiba e a bulldog francesa, em pixel art com gorros de Natal" shape-rendering="crispEdges">
+${Array.from({length:19},(_,i)=>`<rect x="${i*16+4}" y="${6+Math.round(Math.sin(i/18*Math.PI)*10)}" width="6" height="6" fill="${['#f2c94c','#e5484d','#5ac18e','#7fa7ff'][i%4]}" class="bulb b${i%3}"/>`).join('')}
+<path d="M0 ${4}Q150 ${30} 300 ${4}" fill="none" stroke="#ffffff55" stroke-width="1"/>
+<rect x="0" y="124" width="300" height="8" fill="#ffffff"/><rect x="0" y="122" width="300" height="2" fill="#dfe6ff"/>
+${spr('eu',4,4,20)}${spr('ela',4,72,20)}${spr('shiba',4,140,68)}${spr('frenchie',4,220,68)}
+${Array.from({length:14},(_,i)=>`<rect x="${(i*53)%296}" y="${(i*37)%110}" width="3" height="3" fill="#fff" class="flake f${i%3}"/>`).join('')}</svg>
+<nav class="nav"><a href="#roteiro">Roteiro</a><a href="#gastos">Gastos</a><span class="pill" id="st"></span></nav></div>
+<svg class="roofs" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><defs><g id="ch"><path d="M0 46V22L30 2l30 20v24z" fill="#ffffff22"/><path d="M30 2l30 20" stroke="#ffffff55" stroke-width="2"/><rect x="22" y="28" width="16" height="18" fill="#ffffff26"/></g></defs>
+${[0,90,210,330,470,560,700,820,950,1070].map((x,i)=>`<use href="#ch" x="${x}" transform="translate(0 ${i%3*4})"/>`).join('')}
+${Array.from({length:40},(_,i)=>`<circle cx="${i*31+12}" cy="${42-(i%4)}" r="${5+(i%3)}" fill="${['#9fb2ff','#e58ac0','#c3a6ff'][i%3]}"/>`).join('')}</svg></header>
+<main><div class="board" id="roteiro"></div>
+<p class="note">Valores de exemplo para 2 pessoas, estimados a partir de preços publicados em 2026; confira nos sites oficiais. Ideias não entram no total. Nesta versão publicada, mudanças feitas aqui valem só na sua tela e somem ao recarregar.</p>
+<section class="band dash" id="gastos"></section></main>
+<dialog id="dlg"><form method="dialog" id="fm"></form></dialog><div id="tst"></div>`;
+const board=root.querySelector('#roteiro'),dash=root.querySelector('#gastos'),dlg=root.querySelector('#dlg'),fmEl=root.querySelector('#fm');
+
+const sorted=d=>S.cards.filter(c=>c.day===d).sort((a,b)=>(a.time||'99:99').localeCompare(b.time||'99:99')||a.o-b.o);
+const inPlan=()=>S.cards.filter(c=>c.day!=='ideias');
+
+function card(c){const k=catOf(c.cat);const hasR=c.real!=null;
+return `<article class="card${c.warn?' hasw':''}" draggable="true" tabindex="0" data-id="${esc(c.id)}"><div class="t ${c.time?'':'none'}">${c.time?esc(c.time):'—'}</div><div><h4>${esc(c.title)}</h4>${c.place?`<p class="pl">${esc(c.place)}</p>`:''}<div class="meta"><span class="chip" style="--c:${k[2]}">${k[1]}</span><span class="money">${hasR?`<s>${R(c.est)}</s><span class="paid">${R(c.real)}</span>`:(c.est?R(c.est):'grátis')}</span></div>${c.warn?`<p class="warn">${esc(c.warn)}</p>`:''}</div></article>`}
+
+function renderBoard(){board.innerHTML=DAYS.map(([d,l,w])=>{const cs=sorted(d);const sum=cs.reduce((a,c)=>a+(c.real??c.est??0),0);
+return `<section class="col ${d==='ideias'?'ideas':''}" data-day="${d}"><header><h3>${l}</h3><span class="wd">${w}</span><span class="sum">${R(sum)}</span></header><div class="list">${cs.map(card).join('')}</div><button class="add" data-day="${d}">+ Adicionar atividade</button></section>`}).join('')}
+
+function renderDash(){const P=inPlan();const B=CATS.reduce((a,c)=>a+(S.budget[c[0]]||0),0);
+const plan=P.reduce((a,c)=>a+(c.est||0),0),real=P.reduce((a,c)=>a+(c.real||0),0);
+const proj=P.reduce((a,c)=>a+(c.real??c.est??0),0),saldo=B-proj,ideas=S.cards.filter(c=>c.day==='ideias').reduce((a,c)=>a+(c.est||0),0);
+const nPaid=P.filter(c=>c.real!=null).length;
+const days=DAYS.slice(1).map(([d,l])=>{const cs=P.filter(c=>c.day===d);return{l,p:cs.reduce((a,c)=>a+(c.est||0),0),r:cs.reduce((a,c)=>a+(c.real||0),0)}});
+const mx=Math.max(1,...days.map(x=>Math.max(x.p,x.r)));
+const cats=CATS.map(([k,l,col])=>{const cs=P.filter(c=>c.cat===k);return{k,l,col,b:S.budget[k]||0,p:cs.reduce((a,c)=>a+(c.est||0),0),r:cs.reduce((a,c)=>a+(c.real||0),0),f:cs.reduce((a,c)=>a+(c.real??c.est??0),0)}});
+dash.innerHTML=`<h2>${saldo>=0?`O roteiro cabe no orçamento, com ${R(saldo)} de folga`:`O roteiro passa ${R(-saldo)} do orçamento`}</h2>
+<p class="lead">A previsão usa o gasto real quando ele já foi lançado e a estimativa nos demais itens. ${nPaid} de ${P.length} atividades já têm gasto real. Ideias somam ${R(ideas)} e ficam fora da conta.</p>
+<div class="kpis"><div class="kpi"><span>Orçamento</span><b>${R(B)}</b><small>soma das categorias</small></div><div class="kpi"><span>Planejado (estimado)</span><b>${R(plan)}</b><small>${B?Math.round(plan/B*100):0}% do orçamento</small></div><div class="kpi"><span>Gasto real até agora</span><b style="color:var(--real)">${R(real)}</b><small>${nPaid} lançamentos</small></div><div class="kpi"><span>Saldo previsto</span><b style="color:${saldo>=0?'var(--ok)':'var(--warn)'}">${R(saldo)}</b><small>orçamento − previsão</small></div></div>
+<div class="grid2"><div><h3>Por dia</h3><div class="legend"><span><i style="background:var(--plan)"></i>Estimado</span><span><i style="background:var(--real)"></i>Real</span></div><div class="bars">${days.map(x=>`<div class="br"><span>${x.l}</span><div class="tr"><div class="bp" style="width:${x.p/mx*100}%"></div><div class="bq" style="width:${x.r/mx*100}%"></div></div><span class="v">${R(x.p)}<em>${R(x.r)}</em></span></div>`).join('')}</div></div>
+<div><h3>Por categoria: orçado e real</h3><div class="legend"><span>Orçado, estimado e real por categoria</span></div><table><thead><tr><th>Categoria</th><th>Orçado</th><th>Estimado</th><th>Real</th></tr></thead><tbody>${cats.map(c=>`<tr><td><span class="chip" style="--c:${c.col}">${c.l}</span><div class="meter"><i class="${c.f>c.b?'over':''}" style="width:${Math.min(100,c.b?c.f/c.b*100:(c.f?100:0))}%"></i></div></td><td><input type="number" inputmode="decimal" min="0" step="50" data-b="${c.k}" value="${c.b}" aria-label="Orçado ${c.l}"></td><td>${R(c.p)}</td><td style="color:var(--real)">${R(c.r)}</td></tr>`).join('')}</tbody><tfoot><tr><td>Total</td><td>${R(B)}</td><td>${R(plan)}</td><td style="color:var(--real)">${R(real)}</td></tr></tfoot></table></div></div>`}
+
+function renderStatus(){root.querySelector('#st').textContent=status}
+function render(){renderBoard();renderDash();renderStatus()}
+
+function change(fn,ms,msg){const prev=JSON.stringify(S);fn();render();if(msg)toast(msg,prev)}
+function toast(msg,prev){const t=root.querySelector('#tst');t.innerHTML=`<div class="toast"><span>${esc(msg)}</span><button type="button">Desfazer</button></div>`;undo=prev;
+t.querySelector('button').onclick=()=>{if(undo){S=JSON.parse(undo);undo=null;render()}t.innerHTML=''};setTimeout(()=>{if(undo===prev){t.innerHTML='';undo=null}},6000)}
+
+let editId=null;
+function openEdit(id,day){const c=id?S.cards.find(x=>x.id===id):{title:'',day,time:'',place:'',cat:'pass',est:null,real:null,notes:''};editId=id;
+fmEl.innerHTML=`<h3>${id?'Editar atividade':'Nova atividade'}</h3>
+${c.warn?`<p class="wbox">${esc(c.warn)} <button type="button" class="btn" data-a="nw" style="min-height:32px;margin-top:6px">Dispensar aviso</button></p>`:''}<label class="f">Atividade<input name="title" required value="${esc(c.title)}" placeholder="Ex.: Snowland"></label>
+<div class="two"><label class="f">Dia<select name="day">${DAYS.map(([d,l])=>`<option value="${d}" ${d===c.day?'selected':''}>${l}${d==='ideias'?'':' de jan'}</option>`).join('')}</select></label><label class="f">Horário<input name="time" type="time" value="${esc(c.time)}"></label></div>
+<div class="two"><label class="f">Local<input name="place" value="${esc(c.place)}"></label><label class="f">Categoria<select name="cat">${CATS.map(k=>`<option value="${k[0]}" ${k[0]===c.cat?'selected':''}>${k[1]}</option>`).join('')}</select></label></div>
+<div class="two"><label class="f">Custo estimado (R$)<input name="est" type="number" inputmode="decimal" min="0" step="1" value="${c.est??''}"></label><label class="f">Gasto real (R$)<input name="real" type="number" inputmode="decimal" min="0" step="1" value="${c.real??''}" placeholder="quando pagar"></label></div>
+<label class="f">Notas<textarea name="notes" rows="2">${esc(c.notes)}</textarea></label>
+<div class="acts">${id?'<button type="button" class="btn del" data-a="del">Excluir</button><button type="button" class="btn" data-a="dup">Duplicar</button>':''}<button type="button" class="btn" data-a="x">Cancelar</button><button class="btn pri" value="ok">Salvar</button></div>`;
+dlg.showModal();fmEl.elements.title.focus()}
+fmEl.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(fmEl);const v={title:f.get('title').trim(),day:f.get('day'),time:f.get('time'),place:f.get('place').trim(),cat:f.get('cat'),est:num(f.get('est')),real:num(f.get('real')),notes:f.get('notes').trim()};if(!v.title)return;
+dlg.close();change(()=>{if(editId)Object.assign(S.cards.find(x=>x.id===editId),v);else S.cards.push({id:'c'+Date.now().toString(36),o:Date.now(),...v})},400)});
+fmEl.addEventListener('click',e=>{const a=e.target.closest('[data-a]')?.dataset.a;if(!a)return;
+if(a==='x')dlg.close();
+if(a==='nw'){dlg.close();change(()=>{delete S.cards.find(x=>x.id===editId).warn},800)}
+if(a==='del'){const c=S.cards.find(x=>x.id===editId);dlg.close();change(()=>{S.cards=S.cards.filter(x=>x.id!==editId)},6500,`"${c.title}" excluída`)}
+if(a==='dup'){const c=S.cards.find(x=>x.id===editId);dlg.close();change(()=>{S.cards.push({...c,id:'c'+Date.now().toString(36),o:c.o+.5,real:null})},1500)}});
+
+board.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)return openEdit(c.dataset.id);const a=e.target.closest('.add');if(a)openEdit(null,a.dataset.day)});
+board.addEventListener('keydown',e=>{const c=e.target.closest('.card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openEdit(c.dataset.id)}});
+let dragId=null;
+board.addEventListener('dragstart',e=>{const c=e.target.closest('.card');if(!c)return;dragId=c.dataset.id;c.classList.add('drag');e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',dragId)});
+board.addEventListener('dragend',e=>{e.target.closest('.card')?.classList.remove('drag');board.querySelectorAll('.over').forEach(x=>x.classList.remove('over'))});
+board.addEventListener('dragover',e=>{const col=e.target.closest('.col');if(!col||!dragId)return;e.preventDefault();board.querySelectorAll('.over').forEach(x=>x!==col.querySelector('.list')&&x.classList.remove('over'));col.querySelector('.list').classList.add('over')});
+board.addEventListener('drop',e=>{const col=e.target.closest('.col');if(!col||!dragId)return;e.preventDefault();const day=col.dataset.day;
+const after=[...col.querySelectorAll('.card:not(.drag)')].find(el=>e.clientY<el.getBoundingClientRect().top+el.offsetHeight/2);
+const list=sorted(day).filter(c=>c.id!==dragId);const i=after?list.findIndex(c=>c.id===after.dataset.id):list.length;
+const prevO=i>0?list[i-1].o:0,nextO=i<list.length?list[i].o:(prevO+2);const id=dragId;dragId=null;
+change(()=>{const c=S.cards.find(x=>x.id===id);c.day=day;c.o=(prevO+nextO)/2},1500)});
+dash.addEventListener('change',e=>{const k=e.target.dataset.b;if(!k)return;change(()=>{S.budget[k]=Math.max(0,num(e.target.value)||0)},800)});
+
+render();
+}
+</script>
+</body></html>
